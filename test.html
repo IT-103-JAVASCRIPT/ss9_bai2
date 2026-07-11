@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Practice</title>
+
+    <style>
+        .box {
+            border: 2px solid #333;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        .red {
+            color: red;
+        }
+
+        .blue {
+            color: blue;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .highlight {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="main-title">DOM Practice Page</h1>
+
+    <!-- Lesson 2: getElementById, class, tag -->
+    <div class="box" id="section1">
+        <h2 class="title">Section 1</h2>
+        <p class="text">Đây là đoạn văn 1</p>
+        <p class="text">Đây là đoạn văn 2</p>
+        <p class="text">Đây là đoạn văn 3</p>
+    </div>
+
+    <!-- Lesson 3: innerText, textContent, innerHTML -->
+    <div class="box" id="section2">
+        <h2 class="title">Section 2</h2>
+        <div id="content">
+            <b>Nội dung ban đầu</b>
+        </div>
+        <button id="change-text-btn">Change Text</button>
+    </div>
+
+    <!-- Lesson 4: getAttribute, setAttribute -->
+    <div class="box" id="section3">
+        <h2 class="title">Attributes</h2>
+        <a id="my-link" href="https://google.com" target="_blank">
+            Go to Google
+        </a>
+        <br><br>
+        <button id="change-link-btn">Change Link</button>
+    </div>
+
+    <!-- Lesson 5 + 6: style & classList -->
+    <div class="box" id="section4">
+        <h2 class="title">Style & ClassList</h2>
+        <p id="style-text">Text này sẽ đổi style</p>
+
+        <button id="red-btn">Red</button>
+        <button id="blue-btn">Blue</button>
+        <button id="toggle-highlight-btn">Toggle Highlight</button>
+    </div>
+
+    <!-- Lesson 7 + 8: traversal, append, remove -->
+    <div class="box" id="section5">
+        <h2 class="title">List</h2>
+
+        <ul id="todo-list">
+            <li class="item">Task 1</li>
+            <li class="item">Task 2</li>
+            <li class="item">Task 3</li>
+        </ul>
+
+        <button id="add-item-btn">Add Item</button>
+        <button id="remove-item-btn">Remove Last Item</button>
+    </div>
+
+    <!-- Lesson 9,10,11: events -->
+    <div class="box" id="section6">
+        <h2 class="title">Events</h2>
+
+        <button id="click-btn">Click me</button>
+
+        <br><br>
+
+        <input type="text" id="keyboard-input" placeholder="Type something">
+
+        <br><br>
+
+        <div id="mouse-area" style="border:1px solid black; padding:20px;">
+            Hover or click here
+        </div>
+    </div>
+
+    <!-- Lesson 12: form submit -->
+    <div class="box" id="section7">
+        <h2 class="title">Form</h2>
+
+        <form id="my-form">
+
+            <label>
+                Name:
+                <input type="text" id="name-input">
+            </label>
+
+            <br><br>
+
+            <label>
+                Email:
+                <input type="email" id="email-input">
+            </label>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <p id="form-result"></p>
+
+    </div>
+
+</body>
+<script>
+    document.getElementById("section2").querySelector("#content").innerHTML = "<i>hihi đổi đc rồi nè </i>"
+</script>
+</html>
